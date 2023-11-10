@@ -15,23 +15,23 @@
 
 |ID|Funcionalidad|Autor|Tipo escenario|Escenario de prueba|Evidencia|
 |----------|------------|------------|------------|------------|------------|
-| EP001|F000||Positivo|IniciarSesion||
-| EP002|F001||Positivo|Crear post||
-| EP003|F001||Positivo|Editar post||
-| EP004|F001||Positivo|Borrar post||
-| EP005|F001||Positivo|Listar post||
-| EP006|F002||Positivo|Crear Pagina||
-| EP007|F002||Positivo|Editar Pagina||
-| EP008|F002||Positivo|Borrar Pagina||
-| EP009|F002||Positivo|Listar Pagina||
-| EP010|F003||Positivo|Crear Tags||
-| EP011|F003||Positivo|Editar Tags||
-| EP012|F003||Positivo|Borrar Tags||
-| EP013|F003||Positivo|Listar Tags||
-| EP014|F004||Positivo|Crear usuario||
-| EP015|F004||Positivo|Editar usuario||
-| EP016|F004||Positivo|Borrar usuario||
-| EP017|F005||Positivo|Crear boletín electrónico||
-| EP018|F005||Positivo|Editar boletín electrónico||
-| EP019|F005||Positivo|Archivar boletín electrónico||
-| EP020|F005||Positivo|Listar boletín electrónico||
+| EP001| F000|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|IniciarSesion||
+| EP002| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Crear post||
+| EP003| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Editar post||
+| EP004| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Borrar post||
+| EP005| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Listar post||
+| EP006| F002|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Crear Pagina||
+| EP007| F002|[@fclopez4](https://github.com/fclopez4)|Positivo|Editar Pagina||
+| EP008| F002|[@fclopez4](https://github.com/fclopez4)|Positivo|Borrar Pagina||
+| EP009| F002|[@fclopez4](https://github.com/fclopez4)|Positivo|Listar Pagina||
+| EP010| F003|[@fclopez4](https://github.com/fclopez4)|Positivo|Crear Tags||
+| EP011| F003|[@fclopez4](https://github.com/fclopez4)|Positivo|Editar Tags||
+| EP012| F003|[@fclopez4](https://github.com/fclopez4)|Positivo|Borrar Tags||
+| EP013| F003|[@fclopez4](https://github.com/fclopez4)|Positivo|Listar Tags||
+| EP014| F004|Wilson Alarcon|Positivo|Crear usuario||
+| EP015| F004|Wilson Alarcon|Positivo|Editar usuario||
+| EP016| F004|Wilson Alarcon|Positivo|Borrar usuario||
+| EP017| F005|Wilson Alarcon|Positivo|Crear boletín electrónico||
+| EP018| F005|Wilson Alarcon|Positivo|Editar boletín electrónico||
+| EP019| F005|Wilson Alarcon|Positivo|Archivar boletín electrónico||
+| EP020| F005|Wilson Alarcon|Positivo|Listar boletín electrónico||
