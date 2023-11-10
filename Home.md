@@ -28,10 +28,10 @@
 | EP011| F003|[@fclopez4](https://github.com/fclopez4)|Positivo|Editar Tags||
 | EP012| F003|[@fclopez4](https://github.com/fclopez4)|Positivo|Borrar Tags||
 | EP013| F003|[@fclopez4](https://github.com/fclopez4)|Positivo|Listar Tags||
-| EP014| F004|Wilson Alarcon|Positivo|Crear usuario||
-| EP015| F004|Wilson Alarcon|Positivo|Editar usuario||
-| EP016| F004|Wilson Alarcon|Positivo|Borrar usuario||
-| EP017| F005|Wilson Alarcon|Positivo|Crear boletín electrónico||
-| EP018| F005|Wilson Alarcon|Positivo|Editar boletín electrónico||
-| EP019| F005|Wilson Alarcon|Positivo|Archivar boletín electrónico||
-| EP020| F005|Wilson Alarcon|Positivo|Listar boletín electrónico||
+| EP014| F004|[@walarconc](https://github.com/walarconc)|Positivo|Crear usuario||
+| EP015| F004|[@walarconc](https://github.com/walarconc)|Positivo|Editar usuario||
+| EP016| F004|[@walarconc](https://github.com/walarconc)|Positivo|Borrar usuario||
+| EP017| F005|[@walarconc](https://github.com/walarconc)|Positivo|Crear boletín electrónico||
+| EP018| F005|[@walarconc](https://github.com/walarconc)|Positivo|Editar boletín electrónico||
+| EP019| F005|[@walarconc](https://github.com/walarconc)|Positivo|Archivar boletín electrónico||
+| EP020| F005|[@walarconc](https://github.com/walarconc)|Positivo|Listar boletín electrónico||
