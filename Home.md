@@ -15,11 +15,11 @@
 
 |ID|Funcionalidad|Autor|Tipo escenario|Escenario de prueba|Evidencia|
 |----------|------------|------------|------------|------------|------------|
-| EP001| F000|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|IniciarSesion||
-| EP002| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Crear post||
-| EP003| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Editar post||
-| EP004| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Borrar post||
-| EP005| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Listar post||
+| EP001| F000|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|IniciarSesion| [Iniciar Sesion](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EVtwGA4ApvlPtATCyaYY8wkBtgSzNCJHeEfw7oBxqqt03A?e=rvJy7e)|
+| EP002| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Crear post|[Crear Post](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/ESrBVkU9i49NnIAUmzhv50gBmNfnqJvBquuDKY1oe1JaXA?e=l1kwFP)|
+| EP003| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Editar post|[Editar Post](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EYwhza46-15AvlXzMo27JgwBNFdndTREU8ee7BgaMaLuoA?e=n4PD7e)|
+| EP004| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Borrar post| [Borrar Post](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EQvGDOhmYidGtxVe4LOqctABDZTNifqZ8dMjM_Juv9-Kdg?e=L35MzT)|
+| EP005| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Listar post|[Listar Post](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EQ6SN5m-oW9Ho2QBPTgIJugB0MsZp-iD4CuqUfTXKinnEg?e=UtAr6g)|
 | EP006| F002|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Crear Pagina| [Crear Pagina](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EZjY5CkDAtFNu6ZJqb6YVacB_kEbj0DeH6woVdaZMaFFdQ?e=2wdPIX) |
 | EP007| F002|[@fclopez4](https://github.com/fclopez4)|Positivo|Editar Pagina||
 | EP008| F002|[@fclopez4](https://github.com/fclopez4)|Positivo|Borrar Pagina||
