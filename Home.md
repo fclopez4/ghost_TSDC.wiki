@@ -20,7 +20,7 @@
 | EP003| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Editar post||
 | EP004| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Borrar post||
 | EP005| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Listar post||
-| EP006| F002|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Crear Pagina||
+| EP006| F002|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Crear Pagina| [Crear Pagina](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EZjY5CkDAtFNu6ZJqb6YVacB_kEbj0DeH6woVdaZMaFFdQ?e=2wdPIX) |
 | EP007| F002|[@fclopez4](https://github.com/fclopez4)|Positivo|Editar Pagina||
 | EP008| F002|[@fclopez4](https://github.com/fclopez4)|Positivo|Borrar Pagina||
 | EP009| F002|[@fclopez4](https://github.com/fclopez4)|Positivo|Listar Pagina||
