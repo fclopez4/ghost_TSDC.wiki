@@ -41,12 +41,29 @@
 ## Análisis API Cypress
 
 ### Ventajas
+- El proceso de ejecución es secuencial y replicable
+- Documentación amplia y actualizada
+- Posibilidad de generar videos por suite de prueba ejecutada
+- Son mas rapidas que un humano
+- Su configuración y puesta en funcionamiento es super facil
 
 ### Desventajas
+- Dificultad para la depuración
+- No cuenta con funcionalidad Record and replay estable
 
 
 ## Análisis herramienta Kraken
 
 ### Ventajas
+- Generación de reporte
+- Son mas rapidas que un humano
+- Ejecución paralela y replicable
+- Usa sintaxis Gherkin, por lo que de primer vistazo se puede entender las acciones que realiza 
 
 ### Desventajas
+- Su configuración y puesta en funcionamiento es super dificil
+- Curva de aprendizaje alta
+- No cuenta con documentación amplia ni actualizada
+- Dependencias desactualizadas
+- Dificultad para realizar ejecución secuencial (Problemas de permisos)
+- Es un envoltorio de cucumber, por lo que es mas practico usar cucumber directamente
