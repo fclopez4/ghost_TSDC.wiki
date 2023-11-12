@@ -29,7 +29,7 @@
 | EP011| F003|[@fclopez4](https://github.com/fclopez4)|Positivo|Editar Tags|[EP011.mp4](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EQoHvK5dAslOqJ-NQ774sioBdz_fQ_G7-H2qdxPcACRHuA?e=7UaAZO)||
 | EP012| F003|[@fclopez4](https://github.com/fclopez4)|Positivo|Borrar Tags|[EP012.mp4](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EZAoxf_zqFtPt5oW8hlJPRoBSRG2vTb5rE1J18bVGCG2WA?e=RWbrXc)||
 | EP013| F003|[@fclopez4](https://github.com/fclopez4)|Positivo|Listar Tags|[EP013.mp4](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EXFpgeSKmppJvj-Pk-HBG8YBcI8p-uis0bBYkwuqHUdeHA?e=4xVVXt)||
-| EP014| F004|[@walarconc](https://github.com/walarconc)|Positivo|Crear usuario|||
+| EP014| F004|[@walarconc](https://github.com/walarconc)|Positivo|Crear usuario|[EP014](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EZ5sJpSnJRZHm4tGVm8oDwABw-yipGxE75K1EcugsYp5Pg?e=lQ7Xcl)||
 | EP015| F004|[@walarconc](https://github.com/walarconc)|Positivo|Editar usuario|||
 | EP016| F004|[@walarconc](https://github.com/walarconc)|Positivo|Borrar usuario|||
 | EP017| F005|[@walarconc](https://github.com/walarconc)|Positivo|Crear boletín electrónico|||
