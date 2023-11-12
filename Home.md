@@ -16,7 +16,7 @@
 
 |ID|Funcionalidad|Autor|Tipo escenario|Escenario de prueba|Evidencia Cypress|Evidencia Kraken|
 |----------|------------|------------|------------|------------|------------|------------|
-| EP001| F000|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|IniciarSesion| [Iniciar Sesion](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EVtwGA4ApvlPtATCyaYY8wkBtgSzNCJHeEfw7oBxqqt03A?e=rvJy7e)||
+| EP001| F000|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|EP001| [Iniciar Sesion](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EVtwGA4ApvlPtATCyaYY8wkBtgSzNCJHeEfw7oBxqqt03A?e=rvJy7e)|[EP001](https://uniandes.sharepoint.com/:u:/s/Pruebasautomatizadasdesoftware/EaGzThXg6aFLrIYA-duDBJABPyvLpSOkBAluJUQBQxt9zA?e=IBrauQ)|
 | EP002| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Crear post|[Crear Post](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/ESrBVkU9i49NnIAUmzhv50gBmNfnqJvBquuDKY1oe1JaXA?e=l1kwFP)||
 | EP003| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Editar post|[Editar Post](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EYwhza46-15AvlXzMo27JgwBNFdndTREU8ee7BgaMaLuoA?e=n4PD7e)||
 | EP004| F001|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|Positivo|Borrar post| [Borrar Post](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EQvGDOhmYidGtxVe4LOqctABDZTNifqZ8dMjM_Juv9-Kdg?e=L35MzT)||
