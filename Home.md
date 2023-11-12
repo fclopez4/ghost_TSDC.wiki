@@ -30,12 +30,12 @@
 | EP012| F003|[@fclopez4](https://github.com/fclopez4)|Positivo|Borrar Tags|[EP012.mp4](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EZAoxf_zqFtPt5oW8hlJPRoBSRG2vTb5rE1J18bVGCG2WA?e=RWbrXc)||
 | EP013| F003|[@fclopez4](https://github.com/fclopez4)|Positivo|Listar Tags|[EP013.mp4](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EXFpgeSKmppJvj-Pk-HBG8YBcI8p-uis0bBYkwuqHUdeHA?e=4xVVXt)||
 | EP014| F004|[@walarconc](https://github.com/walarconc)|Positivo|Crear usuario|[EP014](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EZ5sJpSnJRZHm4tGVm8oDwABw-yipGxE75K1EcugsYp5Pg?e=lQ7Xcl)||
-| EP015| F004|[@walarconc](https://github.com/walarconc)|Positivo|Editar usuario|||
-| EP016| F004|[@walarconc](https://github.com/walarconc)|Positivo|Borrar usuario|||
-| EP017| F005|[@walarconc](https://github.com/walarconc)|Positivo|Crear boletín electrónico|||
-| EP018| F005|[@walarconc](https://github.com/walarconc)|Positivo|Editar boletín electrónico|||
-| EP019| F005|[@walarconc](https://github.com/walarconc)|Positivo|Archivar boletín electrónico|||
-| EP020| F005|[@walarconc](https://github.com/walarconc)|Positivo|Listar boletín electrónico|||
+| EP015| F004|[@walarconc](https://github.com/walarconc)|Positivo|Editar usuario|[EP015](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EWDEO8NqalJIm18N8qwfW-sBYaj7nCp4r5ywRlXkK755lA?e=Q1qsxK)||
+| EP016| F004|[@walarconc](https://github.com/walarconc)|Positivo|Borrar usuario|[EP016](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EfSKf1sVY8ZEtO_fhtx9YlMBQwZRxbcwC1oYeAdu3bpcJg?e=f6lJfx)||
+| EP017| F005|[@walarconc](https://github.com/walarconc)|Positivo|Crear boletín electrónico|[EP017](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/Eeb42d6LhMtDreT9lTeOso8BffSsrZbLlpvwayPo0QI-vQ?e=RvEfE2)||
+| EP018| F005|[@walarconc](https://github.com/walarconc)|Positivo|Editar boletín electrónico|[EP018](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/ET7gNHivoJlNiOqo0h79pbcBc29dqojlyFlpEC84UrzOAw?e=A6LfNO)||
+| EP019| F005|[@walarconc](https://github.com/walarconc)|Positivo|Archivar boletín electrónico|[EP019](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/Efb4uNX8o0BJpzs916XbNPgBE8XWH5D3c9eHVN2YQdCS-w?e=w6ySap)||
+| EP020| F005|[@walarconc](https://github.com/walarconc)|Positivo|Listar boletín electrónico|[EP020](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EZNpD4JENZFBqd8w_LuMA6EBLNbm7tI5aCrlto9H0HXSqQ?e=QFfvZl)||
 
 
 ## Análisis API Cypress
