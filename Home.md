@@ -4,6 +4,7 @@
 
 |ID | Funcionalidad |
 |----------|------------|
+| F000| Login Ghost CMS|
 | F001| Administración de Posts|
 | F002| Administración de Paginas|
 | F003| Administración de Tags|
@@ -35,3 +36,17 @@
 | EP018| F005|[@walarconc](https://github.com/walarconc)|Positivo|Editar boletín electrónico|||
 | EP019| F005|[@walarconc](https://github.com/walarconc)|Positivo|Archivar boletín electrónico|||
 | EP020| F005|[@walarconc](https://github.com/walarconc)|Positivo|Listar boletín electrónico|||
+
+
+## Análisis API Cypress
+
+### Ventajas
+
+### Desventajas
+
+
+## Análisis herramienta Kraken
+
+### Ventajas
+
+### Desventajas
