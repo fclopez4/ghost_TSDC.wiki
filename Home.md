@@ -12,6 +12,52 @@
 | F005| Configuración de boletín electrónico |
 
 
+# Analisis Pruebas VRT (Pruebas de Regresión Visual)
+
+## Escenarios de prueba
+
+|Funcionalidad|Escenario|Escenario de prueba|Autor|
+|----------|------------|------------|------------|
+| F001| EP002| Crear post  |[@AndresClavijoRo](https://github.com/AndresClavijoRo)|
+| F001| EP003| Editar post |[@AndresClavijoRo](https://github.com/AndresClavijoRo)|
+| F002| EP006| Crear Pagina|[@AndresClavijoRo](https://github.com/AndresClavijoRo)|
+| F002| EP007| Editar Pagina|[@fclopez4](https://github.com/fclopez4)|
+| F003| EP010| Crear Tags   |[@fclopez4](https://github.com/fclopez4)|
+| F003| EP011| Editar Tags  |[@fclopez4](https://github.com/fclopez4)|
+| F005| EP017| Crear boletín electrónico   |[@walarconc](https://github.com/walarconc)|
+| F005| EP018| Editar boletín electrónico  |[@walarconc](https://github.com/walarconc)|
+| F005| EP019| Archivar boletín electrónico|[@walarconc](https://github.com/walarconc)|
+
+## ResembleJS
+
+### Ventajas
+- Facil de usar
+- Permite realizar capturas a sitios web
+- Se puede integrar con relativa facilidad a cualquier API de automatización
+- Cuenta con variadas opciones de configuración tales como transparencia, excluir regiones de una imagen, umbral de comparación entre otros.
+
+### Desventajas
+- No genera reporte con las imagenes comparadas, solo generala imagen con las diferencias detectadas
+- Por defecto solo compara imagenes de hasta 1200 pixeles de ancho o de alto
+
+
+## BackstopJS
+
+### Ventajas
+- Genera reporte Html con las imagenes comparadas y las diferencias encontradas
+- Permite realizar capturas a sitios web
+- Integración con playwright y puppeteer
+- Se pueden definir sets de escenarios de prueba en un archivo json
+- Se puede integrar a pipelines de CI
+- Se puede configurar el umbral de comparación en un porcentaje de 0% a 100%
+
+### Desventajas
+- Falta de ejemplos actualizados en la documentación
+- Ausencia de integración con Cypress
+
+
+# Analisis Pruebas E2E (Extremo a Extremo)
+
 ## Escenarios de prueba
 
 |ID|Funcionalidad|Autor|Tipo escenario|Escenario de prueba|Evidencia Cypress|Evidencia Kraken|
@@ -38,7 +84,7 @@
 | EP020| F005|[@walarconc](https://github.com/walarconc)|Positivo|Listar boletín electrónico|[EP020](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EZNpD4JENZFBqd8w_LuMA6EBLNbm7tI5aCrlto9H0HXSqQ?e=QFfvZl)||
 
 
-## Análisis API Cypress
+## API Cypress
 
 ### Ventajas
 - El proceso de ejecución es secuencial y replicable
@@ -52,7 +98,7 @@
 - No cuenta con funcionalidad Record and replay estable
 
 
-## Análisis herramienta Kraken
+## Kraken
 
 ### Ventajas
 - Generación de reporte
