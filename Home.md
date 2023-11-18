@@ -54,7 +54,7 @@
 ### Desventajas
 - Falta de ejemplos actualizados en la documentación
 - Ausencia de integración con Cypress
-
+- Requiere el uso de rutas absolutas para definir las imagenes de referencia de prueba
 
 # Analisis Pruebas E2E (Extremo a Extremo)
 
