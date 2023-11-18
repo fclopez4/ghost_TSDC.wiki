@@ -12,7 +12,7 @@
 | F005| Configuración de boletín electrónico |
 
 
-# Analisis Pruebas VRT (Pruebas de Regresión Visual)
+# Análisis Pruebas VRT (Pruebas de Regresión Visual)
 
 ## Escenarios de prueba
 
@@ -31,20 +31,20 @@
 ## ResembleJS
 
 ### Ventajas
-- Facil de usar
+- Fácil de usar
 - Permite realizar capturas a sitios web
 - Se puede integrar con relativa facilidad a cualquier API de automatización
 - Cuenta con variadas opciones de configuración tales como transparencia, excluir regiones de una imagen, umbral de comparación entre otros.
 
 ### Desventajas
-- No genera reporte con las imagenes comparadas, solo generala imagen con las diferencias detectadas
-- Por defecto solo compara imagenes de hasta 1200 pixeles de ancho o de alto
+- No genera reporte con las imágenes comparadas, solo generala imagen con las diferencias detectadas
+- Por defecto solo compara imágenes de hasta 1200 pixeles de ancho o de alto
 
 
 ## BackstopJS
 
 ### Ventajas
-- Genera reporte Html con las imagenes comparadas y las diferencias encontradas
+- Genera reporte HTML con las imágenes comparadas y las diferencias encontradas
 - Permite realizar capturas a sitios web
 - Integración con playwright y puppeteer
 - Se pueden definir sets de escenarios de prueba en un archivo json
@@ -54,9 +54,9 @@
 ### Desventajas
 - Falta de ejemplos actualizados en la documentación
 - Ausencia de integración con Cypress
-- Requiere el uso de rutas absolutas para definir las imagenes de referencia de prueba
+- Requiere el uso de rutas absolutas para definir las imágenes de referencia y de prueba
 
-# Analisis Pruebas E2E (Extremo a Extremo)
+# Análisis Pruebas E2E (Extremo a Extremo)
 
 ## Escenarios de prueba
 
