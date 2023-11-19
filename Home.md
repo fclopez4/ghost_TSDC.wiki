@@ -14,6 +14,9 @@
 
 # Análisis Pruebas VRT (Pruebas de Regresión Visual)
 
+## Video Proceso VRT
+[Video Proceso VRT](https://uniandes.sharepoint.com/:v:/s/Pruebasautomatizadasdesoftware/EWN-9f2L0LNLstnHLpqvJDIBcV3VPd6fz5doRkZs-WhV4w?e=LfM9nF)
+
 ## Escenarios de prueba
 
 |Funcionalidad|Escenario|Escenario de prueba|Autor|
@@ -27,6 +30,7 @@
 | F005| EP017| Crear boletín electrónico   |[@walarconc](https://github.com/walarconc)|
 | F005| EP018| Editar boletín electrónico  |[@walarconc](https://github.com/walarconc)|
 | F005| EP019| Archivar boletín electrónico|[@walarconc](https://github.com/walarconc)|
+
 
 ## ResembleJS
 
