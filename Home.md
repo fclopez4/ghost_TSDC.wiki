@@ -35,6 +35,16 @@
 | EP028| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con datos maximos permitidos | (pseudo) aleatorio dinámico |
 | EP029| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con limite de datos permitidos | (pseudo) aleatorio dinámico |
 | EP030| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificacion de perfil de ususario con todos los caracteres especiales | (pseudo) aleatorio dinámico |
+|EP001|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro con _nombre mayor a 191 caracteres | a-priori |
+|EP002|	F005|	w.alarconc@uniandes.edu.co|	Negativo	Crear miembro sin email| a-priori |
+|EP003|	F006|	w.alarconc@uniandes.edu.co|	Negativo	Crear miembro con email incorrecto| a-priori |
+|EP004|	F007|	w.alarconc@uniandes.edu.co|	Negativo	Crear miembro con email existente| a-priori |
+|EP005|	F008|	w.alarconc@uniandes.edu.co|	Negativo	Crear miembro con _Nota_  mayor a  500 caracteres| a-priori |
+|EP006|	F009|	w.alarconc@uniandes.edu.co|	Negativo	Editar  miembro Nombre con espacios 191 caracteres| a-priori |
+|EP007|	F010|	w.alarconc@uniandes.edu.co|	Negativo	Editar miembro sin _email_| a-priori |
+|EP008|	F011|	w.alarconc@uniandes.edu.co|	Negativo	Editar  miembro con _email_ incorrecto| a-priori |
+|EP009|	F012|	w.alarconc@uniandes.edu.co|	Negativo	Editar miembro con _email_ existente| a-priori |
+|EP010|	F013|	w.alarconc@uniandes.edu.co|	Negativo	Editar miembro con _Nota_ mayor a  500 caracteres| a-priori |
 
 
 
