@@ -1,5 +1,44 @@
 # Documentación Ghost CMS TSDC
 
+## Estrategia de generación de pruebas
+
+### Escenarios de pruebas
+| ID   | Funcionalidad | Autor                                               | Tipo escenario | Escenario de prueba                             | Estrategia usada             |
+|------|---------------|-----------------------------------------------------|----------------|-------------------------------------------------|------------------------------|
+| EP001| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Galeria imágenes                               | a-priori                     |
+| EP002| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Galeria imágenes sin formato imágenes          | a-priori                     |
+| EP003| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Feature Image formato invalido                  | a-priori                     |
+| EP004| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Feature Image formato valido                    | a-priori                     |
+| EP005| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción con maximos caracteres | a-priori            |
+| EP006| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres alfanumericos | a-priori       |
+| EP007| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres especiales | a-priori           |
+| EP008| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Crear meta card valido a Meta Card (pseudo) aleatorio dinámico | a-priori       |
+| EP009| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Crear Card CALLOUT a post (pseudo) aleatorio dinámico | a-priori               |
+| EP010| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción con maximos caracteres (pseudo) aleatorio dinámico | a-priori       |
+| EP011| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres alfanumericos (pseudo) aleatorio dinámico | a-priori  |
+| EP012| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres especiales (pseudo) aleatorio dinámico | a-priori      |
+| EP013| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validacion fecha y horas invalidas               | Aleatorio                    |
+| EP014| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validacion fecha y horas caracteres especiales  | Aleatorio                    |
+| EP015| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción con maximos caracteres | Aleatorio           |
+| EP016| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres alfanumericos | Aleatorio      |
+| EP017| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres especiales | Aleatorio          |
+| EP018| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validacion fecha y horas invalidas               | Aleatorio                    |
+| EP019| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validacion fecha y horas caracteres especiales  | Aleatorio                    |
+| EP020| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción con maximos caracteres | Aleatorio           |
+| EP021| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres alfanumericos | Aleatorio      |
+| EP022| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres especiales | Aleatorio          |
+| EP023| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con datos validos | a-priori            |
+| EP024| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con datos maximos permitidos | a-priori      |
+| EP025| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con limite de datos permitidos | a-priori  |
+| EP026| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificacion de perfil de ususario con todos los caracteres especiales | a-priori  |
+| EP027| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con datos validos | (pseudo) aleatorio dinámico |
+| EP028| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con datos maximos permitidos | (pseudo) aleatorio dinámico |
+| EP029| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con limite de datos permitidos | (pseudo) aleatorio dinámico |
+| EP030| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificacion de perfil de ususario con todos los caracteres especiales | (pseudo) aleatorio dinámico |
+
+
+
+
 ## Funcionalidades bajo pruebas
 
 |ID | Funcionalidad |
@@ -10,6 +49,7 @@
 | F003| Administración de Tags|
 | F004| Administración de usuarios|
 | F005| Configuración de boletín electrónico |
+| F006| Configuración perfil de usuario administrador |
 
 
 # Análisis Pruebas VRT (Pruebas de Regresión Visual)
@@ -117,3 +157,5 @@
 - Dependencias desactualizadas
 - Dificultad para realizar ejecución secuencial (Problemas de permisos)
 - Es un envoltorio de cucumber, por lo que es mas practico usar cucumber directamente
+
+
