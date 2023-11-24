@@ -35,27 +35,27 @@
 | EP028| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con datos maximos permitidos | (pseudo) aleatorio dinámico |
 | EP029| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con limite de datos permitidos | (pseudo) aleatorio dinámico |
 | EP030| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificacion de perfil de ususario con todos los caracteres especiales | (pseudo) aleatorio dinámico |
-|EP001|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro con _nombre mayor a 191 caracteres | a-priori |
-|EP002|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro sin email| a-priori |
-|EP003|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro con email incorrecto| a-priori |
-|EP004|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro con email existente| a-priori |
-|EP005|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro con _Nota_  mayor a  500 caracteres| a-priori |
-|EP006|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar  miembro Nombre con espacios 191 caracteres| a-priori |
-|EP007|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar miembro sin _email_| a-priori |
-|EP008|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar  miembro con _email_ incorrecto| a-priori |
-|EP009|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar miembro con _email_ existente| a-priori |
-|EP010|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar miembro con _Nota_ mayor a  500 caracteres| a-priori |
-|EP001|	F005|	w.alarconc@uniandes.edu.co|	Positivo|	Crear newsletter||
-|EP002|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter sin _nombre_||
-|EP003|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter con _nombre_ mayor a 191 caracteres||
-|EP004|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter con _nombre_ existente||
-|EP005|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter con _descripción_ mayor a 2001 caracteres||
-|EP006|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter con _nombre_ y _descripcion_ mayor a 191 y 2001 caracteres respectivamente||
-|EP007|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter sin _nombre_||
-|EP008|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _nombre_ existente||
-|EP009|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _nombre_ mayor a 191||
-|EP010|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _descripción_ mayor a 2001||
-|EP011|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _email_ incorrecto||
+|EP031|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro con _nombre mayor a 191 caracteres | a-priori |
+|EP032|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro sin email| a-priori |
+|EP033|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro con email incorrecto| a-priori |
+|EP034|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro con email existente| a-priori |
+|EP035|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro con _Nota_  mayor a  500 caracteres| a-priori |
+|EP036|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar  miembro Nombre con espacios 191 caracteres| a-priori |
+|EP037|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar miembro sin _email_| a-priori |
+|EP038|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar  miembro con _email_ incorrecto| a-priori |
+|EP039|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar miembro con _email_ existente| a-priori |
+|EP040|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar miembro con _Nota_ mayor a  500 caracteres| a-priori |
+|EP041|	F005|	w.alarconc@uniandes.edu.co|	Positivo|	Crear newsletter||
+|EP042|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter sin _nombre_||
+|EP043|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter con _nombre_ mayor a 191 caracteres||
+|EP044|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter con _nombre_ existente||
+|EP045|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter con _descripción_ mayor a 2001 caracteres||
+|EP046|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter con _nombre_ y _descripcion_ mayor a 191 y 2001 caracteres respectivamente||
+|EP047|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter sin _nombre_||
+|EP048|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _nombre_ existente||
+|EP049|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _nombre_ mayor a 191||
+|EP050|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _descripción_ mayor a 2001||
+|EP051|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _email_ incorrecto||
 
 
 
