@@ -40,7 +40,7 @@
 |EP033|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro con email incorrecto| aleatorio  |
 |EP034|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro con email existente| aleatorio  |
 |EP035|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro con _Nota_  mayor a  500 caracteres| aleatorio  |
-|EP036|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar  miembro Nombre con espacios 191 caracteres| aleatorio  |
+|EP036|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar miembro con _Nombre_ mayor a 191 caracteres | aleatorio  |
 |EP037|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar miembro sin _email_| aleatorio  |
 |EP038|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar  miembro con _email_ incorrecto| aleatorio  |
 |EP039|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Editar miembro con _email_ existente| aleatorio  |
