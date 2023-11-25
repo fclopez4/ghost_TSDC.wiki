@@ -5,36 +5,36 @@
 ### Escenarios de pruebas
 | ID   | Funcionalidad | Autor                                               | Tipo escenario | Escenario de prueba                             | Estrategia usada             |
 |------|---------------|-----------------------------------------------------|----------------|-------------------------------------------------|------------------------------|
-| EP001| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Galeria imágenes                               | a-priori                     |
-| EP002| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Galeria imágenes sin formato imágenes          | a-priori                     |
-| EP003| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Feature Image formato invalido                  | a-priori                     |
-| EP004| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Feature Image formato valido                    | a-priori                     |
-| EP005| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción con maximos caracteres | a-priori            |
-| EP006| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres alfanumericos | a-priori       |
-| EP007| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres especiales | a-priori           |
-| EP008| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Crear meta card valido a Meta Card (pseudo) aleatorio dinámico | a-priori       |
-| EP009| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Crear Card CALLOUT a post (pseudo) aleatorio dinámico | a-priori               |
-| EP010| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción con maximos caracteres (pseudo) aleatorio dinámico | a-priori       |
-| EP011| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres alfanumericos (pseudo) aleatorio dinámico | a-priori  |
-| EP012| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres especiales (pseudo) aleatorio dinámico | a-priori      |
-| EP013| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validacion fecha y horas invalidas               | Aleatorio                    |
-| EP014| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validacion fecha y horas caracteres especiales  | Aleatorio                    |
-| EP015| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción con maximos caracteres | Aleatorio           |
-| EP016| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres alfanumericos | Aleatorio      |
-| EP017| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres especiales | Aleatorio          |
-| EP018| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validacion fecha y horas invalidas               | Aleatorio                    |
-| EP019| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validacion fecha y horas caracteres especiales  | Aleatorio                    |
-| EP020| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción con maximos caracteres | Aleatorio           |
-| EP021| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres alfanumericos | Aleatorio      |
-| EP022| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Creacion de post Nombre y descripción caracteres especiales | Aleatorio          |
-| EP023| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con datos validos | a-priori            |
-| EP024| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con datos maximos permitidos | a-priori      |
-| EP025| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con limite de datos permitidos | a-priori  |
-| EP026| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificacion de perfil de ususario con todos los caracteres especiales | a-priori  |
-| EP027| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con datos validos | (pseudo) aleatorio dinámico |
-| EP028| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con datos maximos permitidos | (pseudo) aleatorio dinámico |
-| EP029| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificación de perfil de usuario con limite de datos permitidos | (pseudo) aleatorio dinámico |
-| EP030| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Modificacion de perfil de ususario con todos los caracteres especiales | (pseudo) aleatorio dinámico |
+| EP001| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Crear post                              | Aleatorio                     |
+| EP002| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Editar post          | Aleatorio                     |
+| EP003| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | crear post con titulo mayor a 256 caracteres                  | Aleatorio                     |
+| EP004| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Agregar imagen feature valida                    | a-priori                     |
+| EP005| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Agregar imagen feature invalida | a-priori            |
+| EP006| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Agregar imagen valida a post | a-priori       |
+| EP007| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Agregar imagen invalida a post | a-priori           |
+| EP008| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Agregar video valido a post | a-priori       |
+| EP009| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Agregar video invalido a post | a-priori               |
+| EP010| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Agregar audio valido a post | a-priori       |
+| EP011| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Agregar audio invalido a post | a-priori  |
+| EP012| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Agregar galeria de imagenes a post | a-priori      |
+| EP013| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Agregar galeria de imagenes con limite de 9 imagenes              | a-priori                    |
+| EP014| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Agregar galeria de imagenes mayor al limite de 9 imagenes  | a-priori                    |
+| EP015| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Agregar fecha de publicación con datos validos | Aleatorio           |
+| EP016| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Agregar fecha de publicación con fechas limite dia actual | Aleatorio      |
+| EP017| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Agregar fecha de publicación con fechas mayores al dia actual | Aleatorio          |
+| EP018| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Crear facebook card en el post con data valida              | Aleatorio                    |
+| EP019| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Crear facebook card en el post con data invalida  | Aleatorio                    |
+| EP020| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Crear facebook card en el post con datos de caracteres limite | Aleatorio           |
+| EP021| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validar input nombre usuario  | (pseudo) aleatorio dinámico |
+| EP022| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validar input slug  | (pseudo) aleatorio dinámico |
+| EP023| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validar input email  | (pseudo) aleatorio dinámico |
+| EP024| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validar input ubicación  | (pseudo) aleatorio dinámico |
+| EP025| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validar input webSite  | (pseudo) aleatorio dinámico |
+| EP026| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validar input perfil facebook | (pseudo) aleatorio dinámico |
+| EP027| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validar input perfil twitter  | (pseudo) aleatorio dinámico |
+| EP028| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Validar input biografia  | (pseudo) aleatorio dinámico |
+| EP029| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Cambiar contraseña valid  | (pseudo) aleatorio dinámico |
+| EP030| F006          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Cambiar contraseña invalida | (pseudo) aleatorio dinámico |
 |EP031|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro con _nombre mayor a 191 caracteres | aleatorio |
 |EP032|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro sin email| aleatorio  |
 |EP033|	F004|	w.alarconc@uniandes.edu.co|	Negativo|	Crear miembro con email incorrecto| aleatorio  |
