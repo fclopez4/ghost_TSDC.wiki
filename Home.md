@@ -56,7 +56,17 @@
 |EP049|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _nombre_ mayor a 191|a-priori|
 |EP050|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _descripción_ mayor a 2001|a-priori|
 |EP051|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _email_ incorrecto|a-priori|
-
+|EP052|	F005|	w.alarconc@uniandes.edu.co|	Positivo|	Crear newsletter|(pseudo) aleatorio dinámico|
+|EP053|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter sin _nombre_|(pseudo) aleatorio dinámico|
+|EP054|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter con _nombre_ mayor a 191 caracteres|(pseudo) aleatorio dinámico|
+|EP055|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter con _nombre_ existente|(pseudo) aleatorio dinámico|
+|EP056|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter con _descripción_ mayor a 2001 caracteres|(pseudo) aleatorio dinámico|
+|EP057|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Crear newsletter con _nombre_ y _descripcion_ mayor a 191 y 2001 caracteres respectivamente|(pseudo) aleatorio dinámico|
+|EP058|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter sin _nombre_|(pseudo) aleatorio dinámico|
+|EP059|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _nombre_ existente|(pseudo) aleatorio dinámico|
+|EP060|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _nombre_ mayor a 191|(pseudo) aleatorio dinámico|
+|EP061|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _descripción_ mayor a 2001|(pseudo) aleatorio dinámico|
+|EP062|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _email_ incorrecto|(pseudo) aleatorio dinámico|
 
 
 
