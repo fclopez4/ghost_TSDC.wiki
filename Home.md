@@ -1,8 +1,28 @@
 # Documentación Ghost CMS TSDC
 
-## Estrategia de generación de pruebas
+## Funcionalidades bajo pruebas
 
-### Escenarios de pruebas
+|ID | Funcionalidad |
+|----------|------------|
+| F000| Login Ghost CMS|
+| F001| Administración de Posts|
+| F002| Administración de Paginas|
+| F003| Administración de Tags|
+| F004| Administración de usuarios|
+| F005| Configuración de boletín electrónico |
+| F006| Configuración perfil de usuario administrador |
+
+
+# Estrategia para la generación de datos
+
+## Descripción Estrategias Utilizadas
+
+- **Pool de datos a-priori**: Para esta estrategia se procedió a generar los datos a través de la herramienta *Mockaroo*, los datos se encuentran alojados en el repositorio en archivos json.
+- **Pool de datos pseudo-aleatorio dinamico**: Para esta estrategia se tomó como base el esquema de datos construido en la generación de datos a-priori, y desde *Mockaroo* se expuso una API que retorna un set de datos distintos en cada llamado, pero cumpliendo con el esquema de datos definido. Dentro del proyecto de pruebas se realiza el llamado a dicho api con la funcionalidad de cypress *cy.request*.
+- **Pool de datos aleatorios**: Para esta estrategia se procedió con el uso del API *fakerjs* el cual fué instalado en el proyecto de pruebas.
+
+
+## Escenarios de pruebas
 | ID   | Funcionalidad | Autor                                               | Tipo escenario | Escenario de prueba                             | Estrategia usada             |
 |------|---------------|-----------------------------------------------------|----------------|-------------------------------------------------|------------------------------|
 | EP001| F001          | [@AndresClavijoRo](https://github.com/AndresClavijoRo) | Positivo       | Crear post                              | Aleatorio                     |
@@ -67,20 +87,36 @@
 |EP060|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _nombre_ mayor a 191|(pseudo) aleatorio dinámico|
 |EP061|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _descripción_ mayor a 2001|(pseudo) aleatorio dinámico|
 |EP062|	F005|	w.alarconc@uniandes.edu.co|	Negativo|	Editar newsletter con _email_ incorrecto|(pseudo) aleatorio dinámico|
-
-
-
-## Funcionalidades bajo pruebas
-
-|ID | Funcionalidad |
-|----------|------------|
-| F000| Login Ghost CMS|
-| F001| Administración de Posts|
-| F002| Administración de Paginas|
-| F003| Administración de Tags|
-| F004| Administración de usuarios|
-| F005| Configuración de boletín electrónico |
-| F006| Configuración perfil de usuario administrador |
+|EP063| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Crear pagina | aleatorio |
+|EP064| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Editar pagina | aleatorio |
+|EP065| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Crear pagina con titulo mayor a 256 caracteres | aleatorio |
+|EP066| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Actualizar fecha de publicación con una fecha valida | aleatorio |
+|EP067| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Actualizar fecha de publicación con una fecha futura | aleatorio |
+|EP068| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Actualizar fecha de publicación con una fecha actual | aleatorio |
+|EP069| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Crear tarjeta de facebook con limite de datos | aleatorio |
+|EP070| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Agregar una imagen principal con formato valido a una pagina | a-priori |
+|EP071| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Agregar una imagen principal con formato invalida a una pagina | a-priori |
+|EP072| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Agregar una imagen con formato valido a una pagina | a-priori |
+|EP073| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Agregar un video con formato valido a una pagina | a-priori |
+|EP074| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Agregar un video con formato invalido a una pagina | a-priori |
+|EP075| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Agregar una galeria con formato valido a una pagina | a-priori |
+|EP076| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Agregar una galeria valida con limite de imagenes a una pagina | a-priori |
+|EP077| F002 | [@fclopez4](https://github.com/fclopez4) | Positivo | Agregar una galeria valida con limite +1 de imagenes a una pagina | a-priori |
+|EP078| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar titulo y descripción de una etiqueta | aleatorio |
+|EP079| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar etiqueta de metadatos de google | aleatorio |
+|EP080| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar etiqueta de X (twitter) | aleatorio |
+|EP081| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar etiqueta de facebook | aleatorio |
+|EP082| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar etiqueta inyección de codigo | aleatorio |
+|EP083| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar titulo y descripción de una etiqueta | a-priori |
+|EP084| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar etiqueta de metadatos de google | a-priori |
+|EP085| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar etiqueta de X (twitter) | a-priori |
+|EP086| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar etiqueta de facebook | a-priori |
+|EP087| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar etiqueta inyección de codigo  | a-priori |
+|EP088| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar titulo y descripción de una etiqueta | (pseudo) aleatorio dinámico |
+|EP089| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar etiqueta de metadatos de google | (pseudo) aleatorio dinámico |
+|EP090| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar etiqueta de X (twitter) | (pseudo) aleatorio dinámico |
+|EP091| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar etiqueta de facebook  | (pseudo) aleatorio dinámico |
+|EP092| F003 | [@fclopez4](https://github.com/fclopez4) | Positivo | Llenar etiqueta inyección de codigo  | (pseudo) aleatorio dinámico |
 
 
 # Análisis Pruebas VRT (Pruebas de Regresión Visual)
